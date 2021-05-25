@@ -6,3 +6,5 @@ Si estás leyendo aquí, muchas gracias por tu interés en este *proyecto piloto
 
 La tecnología digital permitió que, desde muy temprano, se plantearan proyectos de edición digital de fuentes normativas hispano indianas. Sin embargo, la mayor parte de esos proyectos fueron realizados utilizando tecnologías y formatos que rápidamente quedaron obsoletos (la edición en CD, por ejemplo). La finalidad de este repositorio es proponer y discutir el modelo para la edición académica digital de fuentes normativas basada en la iniciativa del consorcio [TEI](https://tei-c.org/). 
 
+![De JanoXploXion - Trabajo propio, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=18872533](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Proyecto_en_construccion.jpg/320px-Proyecto_en_construccion.jpg)
+
