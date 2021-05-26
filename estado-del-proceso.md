@@ -14,8 +14,8 @@ En el siguiente cuadro se lleva un control del estado del proceso de digitalizac
 | CNHID00008 | imgD-TrCop. | 2021-05-24 | s | s | s | s |
 | CNHID00009 | imgD-TrCop. | 2021-05-24 | s | s | s | s |
 | CNHID00010 | imgD-TrCop. | 2021-05-24 | s | s | s | s |
-%| id | digit | fecha | raw | paleo | crit | tei |
-%| id | digit | fecha | raw | paleo | crit | tei |
+| id | digit | fecha | raw | paleo | crit | tei |
+| id | digit | fecha | raw | paleo | crit | tei |
 
 # siglas
 
