@@ -1,15 +1,9 @@
----
-title: Índice de obras
-author: Víctor Gayol
-date: 2021-05-19
----
-
 # Índice CNHID de obras, colecciones de leyes y documentos de archivo
 
 ## Textos digitalizados
 
-Los textos se presentan y se identifican con el número CNHIDXXXXX en el orden
-en el que se comenzó el proceso de digitalización. Se incluye información
+Los textos se presentan y se identifican con el número CNHIDxxxxx que se le asignó por el orden
+en el que se comenzó el proceso de digitalización o se retomó. Se incluye información
 sobre el estado:
 
 | ID  | título | fechas | lugar de producción | fuente de digitalización - Tipo de Copia | fecha de dig | publicado | marcado tei |
