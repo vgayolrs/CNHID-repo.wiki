@@ -6,18 +6,18 @@ Los textos se presentan y se identifican con el número CNHIDxxxxx que se le asi
 en el que se comenzó el proceso de digitalización o se retomó. Se incluye información
 sobre el estado:
 
-| ID  | título | fechas | lugar de producción | fuente de digitalización - Tipo de Copia | fecha de dig | publicado | marcado tei |
-|-----|--------|--------|---------------------|------------------------------------------|--------------|-----------|-------------|
-| CNHID00001 | Arancel de los derechos que han de percibir los receptores de la Real Audiencia de esta Corte | 1741-07-11 | CDMX | TrCop.- FC | 2002 | LJ | NO |
-| CNHID00002 | Arancel de los procuradores de la Real Audiencia de esta Corte | 1741-07-12 | CDMX | TrCop. - FC | 2002 | LJ | NO |
-| CNHID00003 | Arancel de los derechos que han de percebir los Escribanos de Camara de la Real Audiencia de esta Corte, y sus Oficiales| 1741-07-12 | CDMX | TrCop. - FC | 2002 | LJ | no |
-| CNHID00004 | Real ordenanza para el establecimiento e instrucción de intendentes... Nueva España | 1786 | MD | Facs. imgD+OCR | 2017-02-17 | no | en proceso |
-| CNHID00005 | Reales aranceles de los ministros de la real audiencia... | 1699-1727 | CDMX | TrCop. - FC | 2014 | CGJ | en proceso |
-| CNHID00006 | Cedulario de la Nueva España, Vasco de Puga | 1563 | CDMX | Facs.-imgD OCR+TrCop. | 2017-03-31 | no | en proceso |
-| CNHID00007 | Real ordenanza para el establecimiento e instrucción de intendentes... Río de la Plata | 1782 | MD | imgD OCR | 2018-10-20 | no | en proceso |
-| CNHID00008  | Real órden AGN-RCO-136-140 | 1787-03-28 | MD-CDMX | imgD-TrCop. | 2021-05-24 | no | en proceso |
-| CNHID00009  | Real cédula AGN-RCO-139-21 | 1788-01-16 | El Pardo | imgD-TrCop. | 2021-05-24 | no | en proceso |
-| CNHID00010  | Real cédula AGN-RCO-141-79 | 1788-10-07 | San Ildefonso | imgD-TrCop. | 2021-05-24 | no | en proceso |
+| ID  | título | fechas | lugar de producción | publicado | marcado tei |
+|-----|--------|--------|---------------------|-----------|-------------|
+| CNHID00001 | Arancel de los derechos que han de percibir los receptores de la Real Audiencia de esta Corte | 1741-07-11 | CDMX | LJ | NO |
+| CNHID00002 | Arancel de los procuradores de la Real Audiencia de esta Corte | 1741-07-12 | CDMX | LJ | NO |
+| CNHID00003 | Arancel de los derechos que han de percebir los Escribanos de Camara de la Real Audiencia de esta Corte, y sus Oficiales| 1741-07-12 | CDMX | LJ | no |
+| CNHID00004 | Real ordenanza para el establecimiento e instrucción de intendentes... Nueva España | 1786 | MD | no | en proceso |
+| CNHID00005 | Reales aranceles de los ministros de la real audiencia... | 1699-1727 | CDMX | CGJ | en proceso |
+| CNHID00006 | Cedulario de la Nueva España, Vasco de Puga | 1563 | CDMX | no | en proceso |
+| CNHID00007 | Real ordenanza para el establecimiento e instrucción de intendentes... Río de la Plata | 1782 | MD | no | en proceso |
+| CNHID00008  | Real órden AGN-RCO-136-140 | 1787-03-28 | MD-CDMX | no | en proceso |
+| CNHID00009  | Real cédula AGN-RCO-139-21 | 1788-01-16 | El Pardo | no | en proceso |
+| CNHID00010  | Real cédula AGN-RCO-141-79 | 1788-10-07 | San Ildefonso | no | en proceso |
 
 ## Identificación de siglas
 
@@ -28,16 +28,6 @@ Lugar de producción
 | CDMX | Ciudad de México, Nueva España |
 | MD | Madrid, España |
 
-Fuente de digitalización y tipo de copia
-
-| siglas | descripción |
-|--------|-------------|
-| Facs. | Facsimilar |
-| FC | Fotocopia |
-| imgD | Imagen digital |
-| OCR | Reconocimiento óptico de caracteres |
-| TrOrg. | Transcripción del original |
-| TrCop. | Transcripción de copia del original |
 
 Publicación previa
 
@@ -51,7 +41,7 @@ Publicación previa
 ## Textos a digitalizar
 
 La siguiente es una lista no exhaustiva de las obras,
-colecciones de leyes y documentos de archivo que se prevee incluir en el
+colecciones de leyes y documentos de archivo que se prevé incluir en el
 proyecto a corto y mediano plazo.
 
 * 1501 Instrucciones a Nicolás de Ovando
